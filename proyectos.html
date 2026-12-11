@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10110f">
+  <meta name="description" content="Explora los repositorios públicos de M1gx3ll en GitHub.">
+  <title>Proyectos — M1gx3ll</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script src="script.js?v=4" defer></script>
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="M1gx3ll, inicio">
+      <span class="brand-mark">M<span>1</span>gx3ll</span>
+      <span class="brand-caption">PORTFOLIO DE DESARROLLO</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-toggle-label">MENU</span>
+      <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+      <a href="proyectos.html" aria-current="page">Proyectos <span>01</span></a>
+      <a href="foro.html">Foro <span>02</span></a>
+      <a href="sobre-mi.html">Sobre mí <span>03</span></a>
+      <a class="nav-contact" href="https://github.com/M1gx3ll" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="work-section section-pad projects-page">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> CÓDIGO ABIERTO / GITHUB</p>
+          <h1>Mis<br><span class="outline-text">repos</span><span class="lime-dot">.</span></h1>
+        </div>
+        <div class="repo-controls">
+          <p class="section-aside" id="repo-status" aria-live="polite">Consultando GitHub...</p>
+          <button class="repo-refresh" id="repo-refresh" type="button">ACTUALIZAR ↻</button>
+        </div>
+      </div>
+      <div class="repo-grid" id="repo-grid" aria-live="polite">
+        <p class="repo-status mono">CARGANDO REPOSITORIOS DE GITHUB...</p>
+      </div>
+      <a class="github-link" href="https://github.com/M1gx3ll" target="_blank" rel="noopener noreferrer">VER PERFIL COMPLETO EN GITHUB <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="index.html">M<span>1</span>GX3LL</a>
+    <span class="footer-copy mono">PROYECTOS PÚBLICOS ACTUALIZADOS DESDE GITHUB.</span>
+    <a class="back-top mono" href="index.html">INICIO ↑</a>
+    <span class="footer-year mono">© <span id="year">2026</span></span>
+  </footer>
+</body>
+</html>

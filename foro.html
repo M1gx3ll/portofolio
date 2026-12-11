@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10110f">
+  <meta name="description" content="Comunidad de M1gx3ll, impulsada por Flarum.">
+  <title>Foro — M1gx3ll</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script>
+    window.FLARUM_URL = "https://1x01.freeflarum.com";
+  </script>
+  <script src="script.js?v=4" defer></script>
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="M1gx3ll, inicio">
+      <span class="brand-mark">M<span>1</span>gx3ll</span>
+      <span class="brand-caption">PORTFOLIO DE DESARROLLO</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-toggle-label">MENU</span>
+      <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+      <a href="proyectos.html">Proyectos <span>01</span></a>
+      <a href="foro.html" aria-current="page">Foro <span>02</span></a>
+      <a href="sobre-mi.html">Sobre mí <span>03</span></a>
+      <a class="nav-contact" href="https://github.com/M1gx3ll" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="forum-page section-pad">
+      <p class="eyebrow reveal"><span class="eyebrow-line"></span> COMUNIDAD / FLARUM</p>
+      <h1 class="reveal">Hablemos<br><span class="outline-text">de código</span><span class="lime-dot">.</span></h1>
+      <p class="forum-intro">Un espacio para compartir ideas, proyectos y aprender entre todos.</p>
+      <div class="forum-host-status" id="forum-host-status" role="status" aria-live="polite">
+        <span class="status-dot" aria-hidden="true"></span>
+        <p>El foro aún necesita una instancia Flarum alojada. GitHub Pages no ejecuta el servidor PHP ni la base de datos que Flarum requiere.</p>
+      </div>
+      <a class="forum-launch" id="forum-launch" href="#" target="_blank" rel="noopener noreferrer" hidden>ENTRAR AL FORO <span aria-hidden="true">↗</span></a>
+      <a class="text-link forum-docs" href="https://docs.flarum.org/" target="_blank" rel="noopener noreferrer">Documentación oficial de Flarum <span aria-hidden="true">↗</span></a>
+
+      <section class="badge-showcase" aria-labelledby="badge-title">
+        <div class="badge-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> EMBLEMAS DE LA COMUNIDAD</p>
+            <h2 id="badge-title">Pequeños<br><span class="outline-text">reconocimientos</span><span class="lime-dot">.</span></h2>
+          </div>
+          <p>Propuesta visual para los perfiles del foro. Activa FoF Badges en FreeFlarum y configura allí los emblemas que quieras.</p>
+        </div>
+        <div class="badge-grid">
+          <article class="badge-card">
+            <span class="custom-badge badge-pioneer"><span aria-hidden="true">✦</span> PIONERO</span>
+            <h3>Primeros pasos</h3>
+            <p>Para quienes ayudan a poner en marcha la comunidad.</p>
+          </article>
+          <article class="badge-card">
+            <span class="custom-badge badge-builder"><span aria-hidden="true">&lt;/&gt;</span> BUILDER</span>
+            <h3>Manos al código</h3>
+            <p>Para quienes comparten proyectos y soluciones técnicas.</p>
+          </article>
+          <article class="badge-card">
+            <span class="custom-badge badge-helper"><span aria-hidden="true">✳</span> HELPER</span>
+            <h3>Buena onda</h3>
+            <p>Para quienes dan una mano y hacen crecer las conversaciones.</p>
+          </article>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="index.html">M<span>1</span>GX3LL</a>
+    <span class="footer-copy mono">COMUNIDAD CONSTRUIDA CON CURIOSIDAD.</span>
+    <a class="back-top mono" href="index.html">INICIO ↑</a>
+    <span class="footer-year mono">© <span id="year">2026</span></span>
+  </footer>
+</body>
+</html>
